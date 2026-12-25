@@ -5,7 +5,7 @@ from pathlib import Path
 TEXT = "You said I was breaking up. I let you finish. Then I did."
 
 def output_dir():
-    return os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR", "/output")
 
 def main():
     text = TEXT
